@@ -1,5 +1,5 @@
 {
-  "name": "@llmindset/mcp-miro",
+  "name": "@iflow-mcp/mcp-miro",
   "version": "0.1.1",
   "description": "A Model Context Protocol server to connect to the MIRO Whiteboard Application",
   "type": "module",

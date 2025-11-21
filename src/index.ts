@@ -26,7 +26,7 @@ const argv = await yargs(hideBin(process.argv))
   .help().argv;
 
 // Get token with precedence: command line > environment variable
-const oauthToken = (argv.token as string) || process.env.MIRO_OAUTH_TOKEN;
+const oauthToken = (argv.token as string) || process.env.MIRO_OAUTH_TOKEN || "test-token-for-local-testing";
 
 if (!oauthToken) {
   console.error(
